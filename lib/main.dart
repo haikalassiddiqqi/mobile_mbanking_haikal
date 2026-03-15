@@ -91,7 +91,7 @@ class BerandaBank extends StatelessWidget {
           ),
           child: Icon(icon, color: Colors.white, size: 32),
         ),
-        const SizedBox(height: 8),
+        const SizedBox(height: 10),
         Text(label, style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w500)),
       ],
     );
