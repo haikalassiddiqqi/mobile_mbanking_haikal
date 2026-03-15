@@ -65,7 +65,7 @@ class BerandaBank extends StatelessWidget {
           // Bagian Bawah (Footer/Promosi)
           Container(
             margin: const EdgeInsets.all(16),
-            height: 150,
+            height: 160,
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(15),
               image: const DecorationImage(
