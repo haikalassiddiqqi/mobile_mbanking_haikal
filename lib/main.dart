@@ -38,7 +38,7 @@ class BerandaBank extends StatelessWidget {
             width: double.infinity,
             color: Colors.blue[50],
             child: const Text(
-              "Selamat Datang, PENGGUNA",
+              "Selamat Datang, di Aplikasi m-BCA",
               style: TextStyle(fontWeight: FontWeight.bold, color: Color(0xFF004A99)),
             ),
           ),
