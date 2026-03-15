@@ -89,7 +89,7 @@ class BerandaBank extends StatelessWidget {
             color: const Color(0xFF004A99),
             borderRadius: BorderRadius.circular(15),
           ),
-          child: Icon(icon, color: Colors.white, size: 30),
+          child: Icon(icon, color: Colors.white, size: 32),
         ),
         const SizedBox(height: 8),
         Text(label, style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w500)),
